@@ -1,0 +1,38 @@
+/* Aanvullende stijlen voor home pagina layout */
+.project-card .card {
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.project-card .card:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transform: translateY(-2px);
+}
+
+.project-card .card-body {
+    padding: 1.5rem;
+}
+
+.contact-info h5 {
+    border-bottom: 2px solid #7FF5E7;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.skills .badge {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.6rem;
+}
+
+/* Responsive aanpassingen */
+@media (max-width: 768px) {
+    .container.my-5 {
+        margin-top: 2rem !important;
+        margin-bottom: 2rem !important;
+    }
+    
+    .project-card {
+        margin-bottom: 1rem;
+    }
+}
